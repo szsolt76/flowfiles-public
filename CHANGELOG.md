@@ -1,5 +1,9 @@
 # Változások
 
+## 1.0 (2026-12-18)
+- A mappafülek bezárás gombja a program színeit követi a piros X helyett: halvány X, fölé állva kiemelőszínű
+  X kerek háttérrel. Már nem áll a fül szélén, kicsit beljebb került.
+
 ## 0.9.9 (2026-12-18)
 - **Új ablakstílus** (a FlowConnect megoldása): saját fejléc, benne a Flow**Files** név és a verzió
   kiemelőszínű kapszulában, mellette halványan az aktuális hely. Lágy ablakárnyék, lekerekített sarkok,
